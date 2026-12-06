@@ -1,6 +1,7 @@
 version: "3"
 services:
   app:
+    image: ghcr.io/andrejdergavko/calory-diary-backend:main
     build: .
     container_name: calory-diary-app
     env_file:
