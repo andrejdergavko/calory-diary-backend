@@ -23,7 +23,6 @@ export class MealService {
         foods: true,
       },
     });
-
     return mealEntries;
   }
 
